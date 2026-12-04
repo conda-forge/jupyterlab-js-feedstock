@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: jupyterlab-js
-  version: "4.6.5"
+  version: "4.6.7"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: f447e5b31886ff459927471733dfafa4f5f3abe2191173da59e7cbfed2039274
+  sha256: 6ca8b61d06be9cbc59c1a22756b447de748e4a0e992cfa80be91f9fae155f2df
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
